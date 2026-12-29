@@ -10,7 +10,8 @@
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1",
     "discord.js": "^14.16.0",
-    "dotenv": "^16.4.5"
+    "dotenv": "^16.4.5",
+    "sql.js": "^1.17.0"
   },
   "engines": {
     "node": ">=18.17"

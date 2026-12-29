@@ -189,4 +189,8 @@ client.on(Events.GuildMemberRemove, async (member) => {
   }
 });
 
-client.login(process.env.DISCORD_TOKEN);
+const db = require('./db/database');
+db.ready.then(() => {
+  console.log('Database SQLite (sql.js) siap.');
+  client.login(process.env.DISCORD_TOKEN);
+});
